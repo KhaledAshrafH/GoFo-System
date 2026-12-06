@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="GoFo Playground Booking cover" width="100%" />
+<img src="assets/GoFo-Playground-Booking-cover-rounded.png" alt="GoFo Playground Booking cover" width="100%" />
 
 # GoFo Playground Booking
 
